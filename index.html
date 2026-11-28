@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> 
+  <title>Mama Ngozi's Stall</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <header>
+    <h1>Mama Ngozi's Stall</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Products</h2>
+      <ul id="product-list">
+        <!-- render() fills this from the products array -->
+      </ul>
+    </section>
+
+    <section>
+      <h2>Add a product</h2>
+      <form id="add-form">
+        <label for="name">Name</label>
+        <input id="name" type="text">
+
+        <label for="price">Price (₦)</label>
+        <input id="price" type="number">
+
+        <label for="quantity">Quantity</label>
+        <input id="quantity" type="number">
+
+        <button type="submit">Add product</button>
+        <p id="message" class="message"></p>
+      </form>
+    </section>
+
+    <p class="total">Total stock value: <strong id="total">₦0</strong></p>
+  </main>
+
+  <footer>
+    <p>Built by Mr Mike</p>
+  </footer>
+   <script src="script.js" ></script>
+</body>
+</html>

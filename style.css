@@ -1,0 +1,69 @@
+/* Step 3: font, colours, spacing. Refresh the browser after every rule. */
+
+body {
+  font-family: system-ui, Arial;
+  background: #f6f7fb;
+  margin: 0;
+}
+
+header {
+  background: #0b1f44;
+  color: white;
+  padding: 16px;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* The box model: content → padding → border → margin */
+.card {
+  background: white;
+  padding: 12px 16px;          /* space inside the border */
+  border: 1px solid #dde1ea;   /* the edge */
+  margin-bottom: 8px;          /* pushes the next card away */
+}
+
+#product-list {
+  list-style: none;
+  padding: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 320px;
+}
+
+input,
+button {
+  font-size: 16px;   /* 16px stops phones zooming in */
+  padding: 8px;
+}
+
+button {
+  background: #0b1f44;
+  color: white;
+  border: none;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.total {
+  font-size: 20px;
+}
+
+footer {
+  text-align: center;
+  color: #4a5568;
+  padding: 24px;
+}
+
+/* Video C: the message under the form */
+.message {
+  color: #b42318;
+  min-height: 1.2em;
+}
